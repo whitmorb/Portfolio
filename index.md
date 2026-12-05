@@ -10,7 +10,7 @@ My name is Bronson Whitmore, and I am pursuing a Bachelor of Science in Data Sci
 
 Before returning to school, I served in the U.S. Army in satellite communications, where I led a team of 12 soldiers and delivered technical briefings. I also managed a referral program at Lido DAO. These experiences gave me practical experience in handling dangerous equipment, leading teams and taking care of their families, handling sensitive information, managing irreversible payment processes, and building programs in ambiguous or unverifiable domains.
 
-My coursework has included Python and pandas, along with statistical analysis in R and RStudio. I have worked with descriptive statistics, data visualization, correlation, and regression. I am currently learning more about statistical methods and calculus.
+My coursework has included Python and pandas, along with statistical analysis in R and RStudio. I have worked with descriptive statistics, data visualization, correlation, and regression.
 
 I live in Albany, Oregon, with my family. Outside of school, I enjoy soccer and West Coast Swing dancing.
 
@@ -24,6 +24,10 @@ I live in Albany, Oregon, with my family. Outside of school, I enjoy soccer and 
 - Technical communication
 - Leadership and teamwork
 
+### In Progress
+
+I am currently learning more about statistical methods and calculus.
+
 ## Data Science Career Goals
 
 A career direction I would like to pursue using data science is for geopolitical and national security analysis. I enjoy assessing and determining countries’ capabilities and how they use their political systems, geography, institutions, populations, and technologies to pursue national goals. Examining how two adversaries contend with their advantages and constraints is deeply fascinating to me.
@@ -36,10 +40,8 @@ I would also like to explore an internship or research opportunity that combines
 
 ## Projects
 
-Coming soon.
+One possible portfolio project would use public trade or population data to examine a specific national strength or vulnerability. I would explain the data’s limitations and consider competing explanations for the patterns I find.
 
 ## Contact
 
-Contact information coming soon.
-
-[GitHub Profile](https://github.com/whitmorb)
+[LinkedIn](https://www.linkedin.com/in/bronsonwhitmore/) | [GitHub Profile](https://github.com/whitmorb)
