@@ -34,9 +34,9 @@ A career direction I would like to pursue using data science is for geopolitical
 
 Through my Data Science degree and Economics option, I want to develop the tools to investigate broader strategic questions. I am interested in how economic resources and technological development translate into national power, and why countries with similar resources sometimes achieve different results.
 
-Before graduating, I want to strengthen my Python, R, and statistical skills. In my statistics coursework, I have used R and RStudio to summarize data and visualize patterns. I want to apply those skills to a project on trade dependence. I could use Python and pandas to organize public trade data by year and trading partner, then use R to chart how much of one important import comes from a country’s largest suppliers and how that share changes over time. I would explain the data’s limitations and consider competing explanations for the patterns I find.
+Before graduating, I want to do a data science project on U.S dependencies on foreign supplies for critical imports needed for national security and defense. This will help me use and develop skills such as python and RStudio to organize years of data related to the subject. And explain what the data means and where it is limited.
 
-I would also like to explore an internship or research opportunity that combines data analysis with geopolitics. My longer-term goal is to be able to use data science that can distinguish a country’s capabilities from its intentions, make assumptions clear, and communicate uncertainty.
+I would also like to explore an internship or research opportunity that combines data analysis with international affairs. My longer-term goal is to produce assessments that distinguish a country’s capabilities from its intentions, make assumptions clear, and communicate uncertainty.
 
 ## Projects
 
